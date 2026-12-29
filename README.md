@@ -61,8 +61,6 @@ This repository began as a **7th-semester minor project** and evolved into our *
 </a>
 
 <!-- Repository Age -->
-<!-- Repository Age -->
-<!-- Repository Age -->
 <!-- REPO-SECTION-START -->
 <a href="https://github.com/madhurimarawat/Stock-Market-Prediction/actions/workflows/update-repo-age.yml">
   <img src="https://img.shields.io/badge/Repo%20Age-0Y%208M%2022D-%23FFA07A?style=for-the-badge&logo=github&labelColor=%235F9EA0&color=%23FA8072" alt="Repository Age">
@@ -78,7 +76,11 @@ This repository began as a **7th-semester minor project** and evolved into our *
   <a href="https://github.com/madhurimarawat/Stock-Market-Prediction/watchers">
     <img src="https://img.shields.io/github/watchers/madhurimarawat/Stock-Market-Prediction?color=%23FFD166&label=Watchers&labelColor=%23F4B74E&style=for-the-badge&logo=github" alt="GitHub Watchers">
   </a>
-  
+
+<!-- Research Paper -->
+<a href="https://nodes.desci.com/node/cn3FPBDjIsVZ1YbWwyRKYL1qnhtmv-4c7Ic86iMFRko">
+  <img src="https://img.shields.io/badge/Research%20Paper-FFB6D9?labelColor-F48FB1&style=for-the-badge&logo=readthedocs&logoColor=white" alt="Research Paper">
+</a>
 </p>
 
 ![📈 Stock Market Illustration](https://github.com/user-attachments/assets/f5751f74-43c5-4045-aa9f-bb7abd19c1aa)
