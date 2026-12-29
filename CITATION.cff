@@ -1,0 +1,48 @@
+# Citation File Format (CFF) for GitHub Repository
+cff-version: 1.2.0
+
+## Project Metadata
+title: "Advanced Stock Price Forecasting Using a Hybrid Model of Numerical and Textual Analysis"
+message: "If you use this software or research in your work, please cite it using the metadata from this file."
+type: software
+license: MIT
+
+## Authors
+authors:
+  - given-names: "Madhurima"
+    family-names: "Rawat"
+  - given-names: "Geetanshu Dev"
+    family-names: "Meshram"
+  - given-names: "Sneha"
+    family-names: "Jha"
+
+## Abstract
+abstract: >-
+  Stock price prediction has long been a major focus in financial sciences due to the need to anticipate movements in an unpredictable market. Traditional models often rely only on numerical data, overlooking external factors like news and social media. This project introduces a hybrid stock price prediction model that combines historical stock data with sentiment analysis of financial texts for improved accuracy. While initially demonstrated on eight major tech companies, the system is flexible enough to predict the stock prices of any publicly traded company, including popular names like Apple, Nvidia, Tesla, and Microsoft. Numerical data is processed using machine learning algorithms in Scikit-learn, and natural language processing (NLP) techniques assign sentiment scores to textual data. For real-time data handling and visualization, InfluxDB and Grafana are used alongside a detailed Power BI dashboard, which presents key insights, sentiment trends, and predictive analytics in an intuitive format. A Streamlit application allows users to interact with the model easily, and a Flask API backend supports scalable integration and future development. The project is open-source, available on GitHub with complete documentation, ensuring accessibility for collaboration and further innovation. By combining structured numerical analysis with unstructured sentiment data, the project offers a comprehensive and scalable approach to stock market forecasting.
+
+## Links and Keywords
+repository-code: "https://github.com/madhurimarawat/Stock-Market-Prediction"
+url: "https://stock-market-numerical-text-hybrid-prediction.streamlit.app/"
+keywords:
+  - stock-market-prediction
+  - hybrid-model
+  - machine-learning
+  - nlp
+  - streamlit
+  - grafana
+  - influxdb
+  - power-bi
+  - python
+
+## Associated Research Paper
+references:
+  - type: article
+    title: "Advanced Stock Price Forecasting Using a Hybrid Model of Numerical and Textual Analysis"
+    authors:
+      - given-names: "Madhurima"
+        family-names: "Rawat"
+      - given-names: "Geetanshu Dev"
+        family-names: "Meshram"
+      - given-names: "Sneha"
+        family-names: "Jha"
+    url: "https://nodes.desci.com/node/cn3FPBDjIsVZ1YbWwyRKYL1qnhtmv-4c7Ic86iMFRko"
